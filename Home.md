@@ -1,0 +1,1 @@
+Der Mathe Manager ist ein kleines Mathe Programm, der die eine oder andere Hausaufgabe erleichtern soll. Dabei wird der Stoff von Klasse 5 bis 13 mit den elementarsten Dingen abgedeckt (siehe oben). Mehr als 50 Funktionen sind vorhanden, die laufend verbessert werden und die gewohnte Update Überprüfung ist auch dabei.
